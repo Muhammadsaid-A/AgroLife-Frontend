@@ -1,0 +1,181 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Контакты и форма обратной связи">
+    <title data-i18n="contacts_title">Контакты</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- LEFT: Logo -->
+                <div class="nav-left">
+                    <div class="logo">
+                        <h1>🌾 AgroInfo</h1>
+                    </div>
+                </div>
+
+                <!-- CENTER: Navigation Links -->
+                <nav class="nav nav-center">
+                    <button class="burger-menu" aria-label="Меню">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link" data-i18n="nav_home">Главная</a></li>
+                        <li><a href="news.html" class="nav-link" data-i18n="nav_news">Новости</a></li>
+                        <li><a href="gallery.html" class="nav-link" data-i18n="nav_gallery">Галерея</a></li>
+                        <li><a href="video.html" class="nav-link" data-i18n="nav_video">Видео</a></li>
+                        <li><a href="articles.html" class="nav-link" data-i18n="nav_articles">Статьи</a></li>
+                        <li><a href="events-calendar.html" class="nav-link" data-i18n="nav_events">События</a></li>
+                        <li><a href="iftikhori-mo.html" class="nav-link" data-i18n="nav_achievements">Наша гордость</a></li>
+                        <li><a href="contacts.html" class="nav-link active" data-i18n="nav_contacts">Контакты</a></li>
+                    </ul>
+                </nav>
+
+                <!-- RIGHT: Language Switcher -->
+                <div class="nav-right">
+                    <div class="language-switcher">
+                        <button class="lang-btn active" data-lang="ru">РУ</button>
+                        <button class="lang-btn" data-lang="tj">ТJ</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="container">
+            <!-- Page Header -->
+            <div class="page-header">
+                <h1 data-i18n="nav_contacts">Контакты</h1>
+            </div>
+
+            <div class="contacts-wrapper">
+                <!-- Contact Info -->
+                <section class="contacts-info">
+                    <h2 data-i18n="contact_info">Информация о контактах</h2>
+
+                    <div class="contact-item">
+                        <h3 data-i18n="contact_address">Адрес</h3>
+                        <p>улица Сино, 15</p>
+                        <p>Душанбе, 734025</p>
+                        <p data-i18n="country_tajikistan">Таджикистан</p>
+                    </div>
+
+                    <div class="contact-item">
+                        <h3 data-i18n="contact_phone">Телефон</h3>
+                        <p><a href="tel:+992123456789">+992 (0) 123 45 67</a></p>
+                        <p><a href="tel:+992987654321">+992 (0) 987 65 43</a></p>
+                    </div>
+
+                    <div class="contact-item">
+                        <h3 data-i18n="contact_email">Email</h3>
+                        <p><a href="mailto:info@agroinfo.tj">info@agroinfo.tj</a></p>
+                        <p><a href="mailto:support@agroinfo.tj">support@agroinfo.tj</a></p>
+                    </div>
+
+                    <div class="contact-item">
+                        <h3 data-i18n="contact_hours">Режим работы</h3>
+                        <p data-i18n="work_days">Пн-Пт: 09:00 - 17:00</p>
+                        <p data-i18n="weekend">Сб-Вс: Выходной</p>
+                    </div>
+                </section>
+
+                <!-- Contact Form -->
+                <section class="contact-form-section">
+                    <h2 data-i18n="contact_form_title">Форма обратной связи</h2>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="fullName" data-i18n="form_name">Ваше имя</label>
+                            <input type="text" id="fullName" name="fullName" required>
+                            <span class="form-error" id="nameError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email" data-i18n="form_email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                            <span class="form-error" id="emailError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone" data-i18n="form_phone">Телефон</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject" data-i18n="form_subject">Тема</label>
+                            <input type="text" id="subject" name="subject" required>
+                            <span class="form-error" id="subjectError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message" data-i18n="form_message">Сообщение</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <span class="form-error" id="messageError"></span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" data-i18n="form_send">Отправить</button>
+                    </form>
+                    <div class="form-success" id="formSuccess" style="display: none;">
+                        <p data-i18n="form_success">Спасибо! Ваше сообщение отправлено.</p>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Map Section -->
+            <section class="map-section">
+                <h2 data-i18n="contact_location">Наше местоположение</h2>
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3230.619894485451!2d68.77365742339067!3d37.74096627116088!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38aeb7c5a5a5a5a5%3A0x5a5a5a5a5a5a5a5a!2sDushanbe!5e0!3m2!1sru!2stj!4v1234567890" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 data-i18n="footer_about">О сайте</h3>
+                    <p data-i18n="footer_description">Информационный портал для развития сельского хозяйства и поддержки фермеров.</p>
+                </div>
+                <div class="footer-section">
+                    <h3 data-i18n="footer_links">Ссылки</h3>
+                    <ul>
+                        <li><a href="index.html" data-i18n="nav_home">Главная</a></li>
+                        <li><a href="news.html" data-i18n="nav_news">Новости</a></li>
+                        <li><a href="contacts.html" data-i18n="nav_contacts">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3 data-i18n="footer_contact">Контакты</h3>
+                    <p>Email: info@agroinfo.tj</p>
+                    <p>Телефон: +992 (0) 123 45 67</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer_copyright">© 2026 AgroInfo. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/i18n.js"></script>
+    <script src="data/news.js"></script>
+    <script src="data/gallery.js"></script>
+    <script src="data/videos.js"></script>
+    <script src="data/articles.js"></script>
+    <script src="data/events.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,150 @@
+﻿﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Информационный портал сельского хозяйства">
+    <meta name="keywords" content="сельское хозяйство, агро, фермерство">
+    <title data-i18n="site_title">Сельское Хозяйство</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- LEFT: Logo -->
+                <div class="nav-left">
+                    <div class="logo">
+                        <h1>🌾 AgroInfo</h1>
+                    </div>
+                </div>
+
+                <!-- CENTER: Navigation Links -->
+                <nav class="nav nav-center">
+                    <button class="burger-menu" aria-label="Меню">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link active" data-i18n="nav_home">Главная</a></li>
+                        <li><a href="news.html" class="nav-link" data-i18n="nav_news">Новости</a></li>
+                        <li><a href="gallery.html" class="nav-link" data-i18n="nav_gallery">Галерея</a></li>
+                        <li><a href="video.html" class="nav-link" data-i18n="nav_video">Видео</a></li>
+                        <li><a href="articles.html" class="nav-link" data-i18n="nav_articles">Статьи</a></li>
+                        <li><a href="events-calendar.html" class="nav-link" data-i18n="nav_events">События</a></li>
+                        <li><a href="iftikhori-mo.html" class="nav-link" data-i18n="nav_achievements">Наша гордость</a></li>
+                        <li><a href="contacts.html" class="nav-link" data-i18n="nav_contacts">Контакты</a></li>
+                    </ul>
+                </nav>
+
+                <!-- RIGHT: Language Switcher -->
+                <div class="nav-right">
+                    <div class="language-switcher">
+                        <button class="lang-btn active" data-lang="ru">РУ</button>
+                        <button class="lang-btn" data-lang="tj">ТJ</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 data-i18n="hero_title">Современное сельское хозяйство</h1>
+            <p data-i18n="hero_subtitle">Информационный портал для фермеров и аграриев</p>
+            <a href="news.html" class="btn btn-primary" data-i18n="btn_learn_more">Узнать больше</a>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="container">
+            <!-- Latest News Section -->
+            <section class="section">
+                <div class="section-header">
+                    <h2 data-i18n="section_latest_news">Последние новости</h2>
+                    <a href="news.html" class="link-more" data-i18n="link_view_all">Все новости →</a>
+                </div>
+                <div class="news-grid" id="latestNews"></div>
+            </section>
+
+            <!-- Featured Articles Section -->
+            <section class="section">
+                <div class="section-header">
+                    <h2 data-i18n="section_featured_articles">Рекомендуемые статьи</h2>
+                    <a href="articles.html" class="link-more" data-i18n="link_view_all">Все статьи →</a>
+                </div>
+                <div class="articles-grid" id="featuredArticles"></div>
+            </section>
+
+            <!-- Gallery Preview Section -->
+            <section class="section">
+                <div class="section-header">
+                    <h2 data-i18n="section_gallery">Галерея</h2>
+                    <a href="gallery.html" class="link-more" data-i18n="link_view_all">Вся галерея →</a>
+                </div>
+                <div class="gallery-grid" id="galleryPreview"></div>
+            </section>
+
+            <!-- Videos Preview Section -->
+            <section class="section">
+                <div class="section-header">
+                    <h2 data-i18n="section_videos">Видео</h2>
+                    <a href="video.html" class="link-more" data-i18n="link_view_all">Все видео →</a>
+                </div>
+                <div class="videos-grid" id="videosPreview"></div>
+            </section>
+
+            <!-- Upcoming Events Section -->
+            <section class="section">
+                <div class="section-header">
+                    <h2 data-i18n="section_upcoming_events">Предстоящие события</h2>
+                    <a href="events-calendar.html" class="link-more" data-i18n="link_view_all">Все события →</a>
+                </div>
+                <div class="events-list" id="upcomingEvents"></div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 data-i18n="footer_about">О сайте</h3>
+                    <p data-i18n="footer_description">Информационный портал для развития сельского хозяйства и поддержки фермеров.</p>
+                </div>
+                <div class="footer-section">
+                    <h3 data-i18n="footer_links">Ссылки</h3>
+                    <ul>
+                        <li><a href="index.html" data-i18n="nav_home">Главная</a></li>
+                        <li><a href="news.html" data-i18n="nav_news">Новости</a></li>
+                        <li><a href="contacts.html" data-i18n="nav_contacts">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3 data-i18n="footer_contact">Контакты</h3>
+                    <p>Email: info@agroinfo.tj</p>
+                    <p>Телефон: +992 (0) 123 45 67</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer_copyright">© 2026 AgroInfo. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/i18n.js"></script>
+    <script src="data/news.js"></script>
+    <script src="data/gallery.js"></script>
+    <script src="data/videos.js"></script>
+    <script src="data/articles.js"></script>
+    <script src="data/events.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
+
